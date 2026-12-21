@@ -16,3 +16,7 @@ mybatis:
     map-underscore-to-camel-case: true
     #    显示sql
 #    log-impl: org.apache.ibatis.logging.stdout.StdOutImpl
+#日志
+logging:
+  level:
+    org.springframework.jdbc.support.JdbcTransactionManager: info
