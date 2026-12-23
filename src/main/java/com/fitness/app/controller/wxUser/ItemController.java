@@ -9,10 +9,9 @@ import io.swagger.v3.oas.annotations.tags.Tag;
 import jakarta.annotation.Resource;
 import lombok.RequiredArgsConstructor;
 import lombok.extern.slf4j.Slf4j;
-import org.springframework.web.bind.annotation.GetMapping;
-import org.springframework.web.bind.annotation.PathVariable;
-import org.springframework.web.bind.annotation.RequestMapping;
-import org.springframework.web.bind.annotation.RestController;
+import org.springframework.web.bind.annotation.*;
+
+import java.util.List;
 
 @Slf4j
 @RestController
@@ -33,5 +32,13 @@ public class ItemController {
         return Result.success(foodCard);
     }
 
+//    查询ALl食物卡片,分页查询
+    @GetMapping("/FoodCard")
+    @Operation(summary = "查询所有实体卡片", description = "查询所有实体卡片")
+    public Result getAllFoodCards(@RequestParam("pageNum") Integer pageNum, @RequestParam("pageSize") Integer pageSize) {
+        log.info("查询所有食物实体卡片");
+        List<FoodCard> foodCards = itemService.getAllFoodCards(pageNum, pageSize);
+        return Result.success(foodCards);
+    }
+
 }
-//查询实体卡片类
