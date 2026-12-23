@@ -1,0 +1,90 @@
+2026-12-21 16:36:05.462 [main] INFO  com.fitness.FitnessProjectApplication-Starting FitnessProjectApplication using Java 22.0.2 with PID 18100 (D:\work-develop-app\Project\healthy-P\Fitness-Project\target\classes started by Administrator in D:\work-develop-app\Project\healthy-P\Fitness-Project)
+2026-12-21 16:36:05.463 [main] INFO  com.fitness.FitnessProjectApplication-No active profile set, falling back to 1 default profile: "default"
+2026-12-21 16:36:06.366 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer-Tomcat initialized with port 8080 (http)
+2026-12-21 16:36:06.374 [main] INFO  org.apache.coyote.http11.Http11NioProtocol-Initializing ProtocolHandler ["http-nio-8080"]
+2026-12-21 16:36:06.375 [main] INFO  org.apache.catalina.core.StandardService-Starting service [Tomcat]
+2026-12-21 16:36:06.380 [main] INFO  org.apache.catalina.core.StandardEngine-Starting Servlet engine: [Apache Tomcat/10.1.48]
+2026-12-21 16:36:06.415 [main] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]-Initializing Spring embedded WebApplicationContext
+2026-12-21 16:36:06.415 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext-Root WebApplicationContext: initialization completed in 924 ms
+2026-12-21 16:36:06.683 [main] INFO  o.s.v.beanvalidation.OptionalValidatorFactoryBean-Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+2026-12-21 16:36:07.402 [main] INFO  o.s.b.actuate.endpoint.web.EndpointLinksResolver-Exposing 1 endpoint beneath base path '/actuator'
+2026-12-21 16:36:07.433 [main] INFO  org.apache.coyote.http11.Http11NioProtocol-Starting ProtocolHandler ["http-nio-8080"]
+2026-12-21 16:36:07.439 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer-Tomcat started on port 8080 (http) with context path '/'
+2026-12-21 16:36:07.447 [main] INFO  com.fitness.FitnessProjectApplication-Started FitnessProjectApplication in 2.263 seconds (process running for 2.725)
+2026-12-21 16:36:07.968 [RMI TCP Connection(3)-10.54.150.206] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]-Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-21 16:36:07.968 [RMI TCP Connection(3)-10.54.150.206] INFO  org.springframework.web.servlet.DispatcherServlet-Initializing Servlet 'dispatcherServlet'
+2026-12-21 16:36:07.969 [RMI TCP Connection(3)-10.54.150.206] INFO  org.springframework.web.servlet.DispatcherServlet-Completed initialization in 1 ms
+2026-12-21 16:36:07.968 [RMI TCP Connection(2)-10.54.150.206] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Starting...
+2026-12-21 16:36:08.132 [RMI TCP Connection(2)-10.54.150.206] INFO  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@b01b63f
+2026-12-21 16:36:08.134 [RMI TCP Connection(2)-10.54.150.206] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Start completed.
+2026-12-21 16:36:33.096 [http-nio-8080-exec-1] INFO  com.fitness.app.controller.wxUser.ItemController-查询单个食物实体卡片，id：1
+2026-12-21 16:36:33.097 [http-nio-8080-exec-1] INFO  c.fitness.app.service.wxUser.impl.ItemServiceImpl-查询食物实体卡片1
+2026-12-21 16:37:03.866 [SpringApplicationShutdownHook] INFO  o.s.boot.web.embedded.tomcat.GracefulShutdown-Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-21 16:37:03.875 [tomcat-shutdown] INFO  o.s.boot.web.embedded.tomcat.GracefulShutdown-Graceful shutdown complete
+2026-12-21 16:37:03.879 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Shutdown initiated...
+2026-12-21 16:37:03.882 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Shutdown completed.
+2026-12-21 16:37:06.133 [main] INFO  com.fitness.FitnessProjectApplication-Starting FitnessProjectApplication using Java 22.0.2 with PID 11528 (D:\work-develop-app\Project\healthy-P\Fitness-Project\target\classes started by Administrator in D:\work-develop-app\Project\healthy-P\Fitness-Project)
+2026-12-21 16:37:06.134 [main] INFO  com.fitness.FitnessProjectApplication-No active profile set, falling back to 1 default profile: "default"
+2026-12-21 16:37:07.066 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer-Tomcat initialized with port 8080 (http)
+2026-12-21 16:37:07.090 [main] INFO  org.apache.coyote.http11.Http11NioProtocol-Initializing ProtocolHandler ["http-nio-8080"]
+2026-12-21 16:37:07.091 [main] INFO  org.apache.catalina.core.StandardService-Starting service [Tomcat]
+2026-12-21 16:37:07.091 [main] INFO  org.apache.catalina.core.StandardEngine-Starting Servlet engine: [Apache Tomcat/10.1.48]
+2026-12-21 16:37:07.132 [main] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]-Initializing Spring embedded WebApplicationContext
+2026-12-21 16:37:07.132 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext-Root WebApplicationContext: initialization completed in 975 ms
+2026-12-21 16:37:07.422 [main] INFO  o.s.v.beanvalidation.OptionalValidatorFactoryBean-Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+2026-12-21 16:37:08.174 [main] INFO  o.s.b.actuate.endpoint.web.EndpointLinksResolver-Exposing 1 endpoint beneath base path '/actuator'
+2026-12-21 16:37:08.210 [main] INFO  org.apache.coyote.http11.Http11NioProtocol-Starting ProtocolHandler ["http-nio-8080"]
+2026-12-21 16:37:08.216 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer-Tomcat started on port 8080 (http) with context path '/'
+2026-12-21 16:37:08.225 [main] INFO  com.fitness.FitnessProjectApplication-Started FitnessProjectApplication in 2.34 seconds (process running for 2.771)
+2026-12-21 16:37:08.684 [RMI TCP Connection(1)-10.54.150.206] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]-Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-21 16:37:08.684 [RMI TCP Connection(1)-10.54.150.206] INFO  org.springframework.web.servlet.DispatcherServlet-Initializing Servlet 'dispatcherServlet'
+2026-12-21 16:37:08.684 [RMI TCP Connection(3)-10.54.150.206] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Starting...
+2026-12-21 16:37:08.685 [RMI TCP Connection(1)-10.54.150.206] INFO  org.springframework.web.servlet.DispatcherServlet-Completed initialization in 1 ms
+2026-12-21 16:37:08.841 [RMI TCP Connection(3)-10.54.150.206] INFO  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@76d596f8
+2026-12-21 16:37:08.847 [RMI TCP Connection(3)-10.54.150.206] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Start completed.
+2026-12-21 16:37:21.644 [SpringApplicationShutdownHook] INFO  o.s.boot.web.embedded.tomcat.GracefulShutdown-Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-21 16:37:21.652 [tomcat-shutdown] INFO  o.s.boot.web.embedded.tomcat.GracefulShutdown-Graceful shutdown complete
+2026-12-21 16:37:21.659 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Shutdown initiated...
+2026-12-21 16:37:21.664 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Shutdown completed.
+2026-12-21 16:37:49.267 [main] INFO  com.fitness.FitnessProjectApplication-Starting FitnessProjectApplication using Java 22.0.2 with PID 9560 (D:\work-develop-app\Project\healthy-P\Fitness-Project\target\classes started by Administrator in D:\work-develop-app\Project\healthy-P\Fitness-Project)
+2026-12-21 16:37:49.268 [main] INFO  com.fitness.FitnessProjectApplication-No active profile set, falling back to 1 default profile: "default"
+2026-12-21 16:37:50.123 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer-Tomcat initialized with port 8080 (http)
+2026-12-21 16:37:50.132 [main] INFO  org.apache.coyote.http11.Http11NioProtocol-Initializing ProtocolHandler ["http-nio-8080"]
+2026-12-21 16:37:50.133 [main] INFO  org.apache.catalina.core.StandardService-Starting service [Tomcat]
+2026-12-21 16:37:50.133 [main] INFO  org.apache.catalina.core.StandardEngine-Starting Servlet engine: [Apache Tomcat/10.1.48]
+2026-12-21 16:37:50.172 [main] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]-Initializing Spring embedded WebApplicationContext
+2026-12-21 16:37:50.173 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext-Root WebApplicationContext: initialization completed in 882 ms
+2026-12-21 16:37:50.439 [main] INFO  o.s.v.beanvalidation.OptionalValidatorFactoryBean-Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+2026-12-21 16:37:51.158 [main] INFO  o.s.b.actuate.endpoint.web.EndpointLinksResolver-Exposing 1 endpoint beneath base path '/actuator'
+2026-12-21 16:37:51.189 [main] INFO  org.apache.coyote.http11.Http11NioProtocol-Starting ProtocolHandler ["http-nio-8080"]
+2026-12-21 16:37:51.196 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer-Tomcat started on port 8080 (http) with context path '/'
+2026-12-21 16:37:51.203 [main] INFO  com.fitness.FitnessProjectApplication-Started FitnessProjectApplication in 2.173 seconds (process running for 2.596)
+2026-12-21 16:37:51.315 [RMI TCP Connection(1)-10.54.150.206] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]-Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-21 16:37:51.315 [RMI TCP Connection(1)-10.54.150.206] INFO  org.springframework.web.servlet.DispatcherServlet-Initializing Servlet 'dispatcherServlet'
+2026-12-21 16:37:51.315 [RMI TCP Connection(2)-10.54.150.206] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Starting...
+2026-12-21 16:37:51.316 [RMI TCP Connection(1)-10.54.150.206] INFO  org.springframework.web.servlet.DispatcherServlet-Completed initialization in 1 ms
+2026-12-21 16:37:51.474 [RMI TCP Connection(2)-10.54.150.206] INFO  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@6367dadd
+2026-12-21 16:37:51.481 [RMI TCP Connection(2)-10.54.150.206] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Start completed.
+2026-12-21 16:38:02.766 [SpringApplicationShutdownHook] INFO  o.s.boot.web.embedded.tomcat.GracefulShutdown-Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-21 16:38:02.777 [tomcat-shutdown] INFO  o.s.boot.web.embedded.tomcat.GracefulShutdown-Graceful shutdown complete
+2026-12-21 16:38:02.781 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Shutdown initiated...
+2026-12-21 16:38:02.786 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Shutdown completed.
+2026-12-21 16:38:35.293 [main] INFO  com.fitness.FitnessProjectApplication-Starting FitnessProjectApplication using Java 22.0.2 with PID 18176 (D:\work-develop-app\Project\healthy-P\Fitness-Project\target\classes started by Administrator in D:\work-develop-app\Project\healthy-P\Fitness-Project)
+2026-12-21 16:38:35.294 [main] INFO  com.fitness.FitnessProjectApplication-No active profile set, falling back to 1 default profile: "default"
+2026-12-21 16:38:36.146 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer-Tomcat initialized with port 8080 (http)
+2026-12-21 16:38:36.155 [main] INFO  org.apache.coyote.http11.Http11NioProtocol-Initializing ProtocolHandler ["http-nio-8080"]
+2026-12-21 16:38:36.156 [main] INFO  org.apache.catalina.core.StandardService-Starting service [Tomcat]
+2026-12-21 16:38:36.156 [main] INFO  org.apache.catalina.core.StandardEngine-Starting Servlet engine: [Apache Tomcat/10.1.48]
+2026-12-21 16:38:36.196 [main] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]-Initializing Spring embedded WebApplicationContext
+2026-12-21 16:38:36.197 [main] INFO  o.s.b.w.s.c.ServletWebServerApplicationContext-Root WebApplicationContext: initialization completed in 876 ms
+2026-12-21 16:38:36.440 [main] INFO  o.s.v.beanvalidation.OptionalValidatorFactoryBean-Failed to set up a Bean Validation provider: jakarta.validation.NoProviderFoundException: Unable to create a Configuration, because no Jakarta Bean Validation provider could be found. Add a provider like Hibernate Validator (RI) to your classpath.
+2026-12-21 16:38:37.156 [main] INFO  o.s.b.actuate.endpoint.web.EndpointLinksResolver-Exposing 1 endpoint beneath base path '/actuator'
+2026-12-21 16:38:37.189 [main] INFO  org.apache.coyote.http11.Http11NioProtocol-Starting ProtocolHandler ["http-nio-8080"]
+2026-12-21 16:38:37.195 [main] INFO  o.s.boot.web.embedded.tomcat.TomcatWebServer-Tomcat started on port 8080 (http) with context path '/'
+2026-12-21 16:38:37.204 [main] INFO  com.fitness.FitnessProjectApplication-Started FitnessProjectApplication in 2.162 seconds (process running for 2.652)
+2026-12-21 16:38:37.711 [RMI TCP Connection(2)-10.54.150.206] INFO  o.a.c.core.ContainerBase.[Tomcat].[localhost].[/]-Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-21 16:38:37.711 [RMI TCP Connection(2)-10.54.150.206] INFO  org.springframework.web.servlet.DispatcherServlet-Initializing Servlet 'dispatcherServlet'
+2026-12-21 16:38:37.712 [RMI TCP Connection(2)-10.54.150.206] INFO  org.springframework.web.servlet.DispatcherServlet-Completed initialization in 0 ms
+2026-12-21 16:38:37.712 [RMI TCP Connection(1)-10.54.150.206] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Starting...
+2026-12-21 16:38:37.861 [RMI TCP Connection(1)-10.54.150.206] INFO  com.zaxxer.hikari.pool.HikariPool-HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@51e073b9
+2026-12-21 16:38:37.868 [RMI TCP Connection(1)-10.54.150.206] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Start completed.
