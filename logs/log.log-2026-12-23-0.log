@@ -24,3 +24,7 @@
 2026-12-23 16:41:54.273 [http-nio-8080-exec-3] INFO  c.fitness.app.service.wxUser.impl.ItemServiceImpl-查询所有食物实体卡片
 2026-12-23 16:42:02.846 [http-nio-8080-exec-4] INFO  com.fitness.app.controller.wxUser.ItemController-查询所有食物实体卡片
 2026-12-23 16:42:02.846 [http-nio-8080-exec-4] INFO  c.fitness.app.service.wxUser.impl.ItemServiceImpl-查询所有食物实体卡片
+2026-12-23 16:49:27.943 [SpringApplicationShutdownHook] INFO  o.s.boot.web.embedded.tomcat.GracefulShutdown-Commencing graceful shutdown. Waiting for active requests to complete
+2026-12-23 16:49:27.956 [tomcat-shutdown] INFO  o.s.boot.web.embedded.tomcat.GracefulShutdown-Graceful shutdown complete
+2026-12-23 16:49:27.962 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Shutdown initiated...
+2026-12-23 16:49:27.977 [SpringApplicationShutdownHook] INFO  com.zaxxer.hikari.HikariDataSource-HikariPool-1 - Shutdown completed.
